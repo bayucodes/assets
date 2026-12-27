@@ -155,7 +155,7 @@
     "judul": "JADWAL MAKAN (diringkas ke Ket. Lain)",
     "keterangan": "Dibaca Code.gs. suplemen = merek susu yang dikenali. jam_utama tidak ditulis kecuali di ruang_tulis_semua_jam (kosongkan [] untuk menulis semua jam). contoh diperiksa lewat menu Tes aturan GitHub",
     "suplemen": ["peptisol", "entramix", "nefrisol", "peptamen", "diabetasol", "hepatosol", "ensure", "neomune", "fresubin", "nutren", "glucerna", "nephrisol", "proten"],
-    "jam_utama": [6, 7, 11, 12, 18],
+    "jam_utama": [6, 7, 11, 12, 17, 18],
     "ruang_tulis_semua_jam": ["icu", "iccu", "nicu", "picu"],
     "contoh": [
       {
@@ -335,10 +335,30 @@
       }
     ]
   },
+  "klinis": {
+    "judul": "MPASI, OPERASI/PUASA, PEMICU DIET, JAM MAKAN, TAB MAPPING",
+    "keterangan": "jam_makan jam desimal (6.5 = 06.30). jeda_puasa_jam dipakai jika jam puasa tidak ditulis. pemicu_diet: kata -> Diet Info + Ket. Lain. tab_mapping = bagian nama tab yang dibaca",
+    "mpasi": {"kata": ["mpasi", "mp asi", "mp-asi"], "bentuk": "Bubur Saring", "alat": "Bowl"},
+    "jam_makan": {"pagi": [6, 6.5], "siang": [11, 11.5], "malam": [17, 17.5]},
+    "jeda_puasa_jam": 6,
+    "kata_operasi": ["sc", "operasi", "op", "kuret", "kuretase", "orif", "laparotomi", "apendiktomi", "appendektomi", "odontektomi", "pembedahan", "tindakan"],
+    "sampel": 1,
+    "tab_mapping": ["VK", "INTENSIF", "RWI ANAK", "RWI OBGYN", "RWI MULYA 1", "RWI MULYA 2", "RWI UMUM 1"],
+    "pemicu_diet": [
+      {"kata": ["iritatif lambung", "iritasi lambung", "iritstif lambung", "merangsang lambung", "gastritis", "maag", "dispepsia", "gerd"], "diet": "Lambung", "ket": "XSantan&Berminyak"},
+      {"kata": ["asam urat", "hiperurisemia", "gout"], "diet": "R. Purin", "ket": "XPurin"},
+      {"kata": ["hipertensi", "darah tinggi"], "diet": "R. Garam", "ket": ""},
+      {"kata": ["kolesterol tinggi", "hiperkolesterol", "dislipidemia"], "diet": "R. Kolesterol", "ket": ""},
+      {"kata": ["gula darah tinggi", "diabetes", "hiperglikemia"], "diet": "DM", "ket": ""}
+    ]
+  },
   "ai": {
     "judul": "TUGAS DAN CONTOH UNTUK AI (dibaca worker.js)",
     "keterangan": "Tambahkan contoh kalimat fiktif kalau AI salah membaca suatu kasus",
-    "aturan_tambahan": [],
+    "aturan_tambahan": [
+      "Pahami pantangan berdasarkan ilmu gizi: pemicu asam urat -> diet \"R. Purin\"; makanan iritatif lambung (santan, berminyak, pedas, asam) -> diet \"Lambung\"; berlaku juga untuk penyakit lain (ginjal, jantung, hati, DM) dengan nama diet yang sesuai",
+      "Jangan menghapus atau mengubah keterangan operasi, puasa, MPASI, dan jam"
+    ],
     "contoh": [
       "ket \"pasien tidak bisa makan ikan\", diet \"\" -> alergi \"X Ikan\", diet \"\", ket \"\"",
       "ket \"Tidak ada alergi\", diet \"\" -> alergi \"-\", diet \"\", ket \"\"",
