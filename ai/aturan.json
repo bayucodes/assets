@@ -343,7 +343,7 @@
     "jeda_puasa_jam": 6,
     "kata_operasi": ["sc", "operasi", "op", "kuret", "kuretase", "orif", "laparotomi", "apendiktomi", "appendektomi", "odontektomi", "pembedahan", "tindakan"],
     "sampel": 1,
-    "kata_request": ["cincang", "suwir", "lunak", "lembek", "halus", "blender", "potong", "kecap", "only", "kuah", "nasi", "bubur", "tim", "kentang", "roti", "lauk", "sayur", "buah", "pisang", "jeruk", "pepaya", "melon", "semangka", "putel", "telur", "ikan", "ayam", "daging", "tahu", "tempe", "santan", "berminyak", "pedas", "purin", "extra", "xtra", "ekstra", "tambah", "tanpa", "hindari", "pantang"],
+    "kata_request": ["cincang", "suwir", "halus", "blender", "potong", "kecap", "only", "kuah", "bbn", "bubur nasi", "lunch", "kentang", "roti", "lauk", "sayur", "buah", "pisang", "jeruk", "pepaya", "melon", "semangka", "putel", "telur", "ikan", "ayam", "daging", "tahu", "tempe", "santan", "berminyak", "pedas", "purin", "extra", "xtra", "ekstra", "tambah", "tanpa", "hindari", "pantang"],
     "tab_mapping": ["VK", "INTENSIF", "RWI ANAK", "RWI OBGYN", "RWI MULYA 1", "RWI MULYA 2", "RWI UMUM 1"],
     "pemicu_diet": [
       {"kata": ["iritatif lambung", "iritasi lambung", "iritstif lambung", "merangsang lambung", "gastritis", "maag", "dispepsia", "gerd"], "diet": "Lambung", "ket": "XSantan&Berminyak"},
