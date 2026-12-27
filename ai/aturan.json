@@ -1,0 +1,162 @@
+{
+  "_petunjuk": "Edit nilainya saja, jangan ganti nama kunci. Baris 'judul' dan 'keterangan' hanya penjelasan. Jangan isi data pasien atau token.",
+  "koreksi_ejaan": {
+    "judul": "KOREKSI EJAAN",
+    "keterangan": "Kata utuh yang diganti sebelum diproses",
+    "daftar": [
+      {
+        "dari": "diit",
+        "jadi": "Diet"
+      },
+      {
+        "dari": "diitnya",
+        "jadi": "Dietnya"
+      }
+    ]
+  },
+  "nama_diet": {
+    "judul": "NAMA DIET (masuk Diet Info, bukan Alergi)",
+    "keterangan": "nama = yang tampil di label, kata = semua cara penulisannya",
+    "daftar": [
+      {
+        "nama": "TKTP",
+        "kata": ["tktp"]
+      },
+      {
+        "nama": "DM",
+        "kata": ["dm"]
+      },
+      {
+        "nama": "Ginjal",
+        "kata": ["ginjal"]
+      },
+      {
+        "nama": "Jantung",
+        "kata": ["jantung"]
+      },
+      {
+        "nama": "Hati",
+        "kata": ["hati"]
+      },
+      {
+        "nama": "Lambung",
+        "kata": ["lambung"]
+      },
+      {
+        "nama": "R. Garam",
+        "kata": ["rendah garam", "rendah garm", "r. garam", "r. garm", "rg"]
+      },
+      {
+        "nama": "R. Protein",
+        "kata": ["rendah protein", "r. protein"]
+      },
+      {
+        "nama": "R. Lemak",
+        "kata": ["rendah lemak", "r. lemak"]
+      },
+      {
+        "nama": "R. Purin",
+        "kata": ["rendah purin", "r. purin"]
+      },
+      {
+        "nama": "R. Serat",
+        "kata": ["rendah serat", "r. serat"]
+      },
+      {
+        "nama": "R. Kalium",
+        "kata": ["rendah kalium", "r. kalium"]
+      },
+      {
+        "nama": "R. Kolesterol",
+        "kata": ["rendah kolesterol", "r. kolesterol"]
+      },
+      {
+        "nama": "Tinggi Protein",
+        "kata": ["tinggi protein"]
+      },
+      {
+        "nama": "Tinggi Serat",
+        "kata": ["tinggi serat"]
+      }
+    ]
+  },
+  "diet_khusus": {
+    "judul": "SONDE, SUSU, DAN DIET KHUSUS LAIN",
+    "keterangan": "Urutan = prioritas. bentuk harus salah satu pilihan dropdown. Takaran dan jam ditulis ke Ket. Lain",
+    "daftar": [
+      {
+        "nama": "sonde",
+        "kata_pemicu": ["sonde"],
+        "batal_jika_didahului": ["lepas", "aff", "stop", "tanpa", "bukan"],
+        "kata_pemicu_khusus_bentuk": [],
+        "khusus_bentuk": "",
+        "bentuk": "Bubur Saring",
+        "awalan_ket": "BS"
+      },
+      {
+        "nama": "susu",
+        "kata_pemicu": ["diet susu"],
+        "batal_jika_didahului": [],
+        "kata_pemicu_khusus_bentuk": ["susu"],
+        "khusus_bentuk": "Makanan Cair",
+        "bentuk": "Makanan Cair",
+        "awalan_ket": ""
+      }
+    ]
+  },
+  "alat_makan": {
+    "judul": "ALAT MAKAN",
+    "keterangan": "Prioritas dari atas: asuransi, VK isolasi, ruang_piring, ruang_disposable, bentuk, lainnya. Ruang ditulis huruf kecil tanpa spasi (awalan)",
+    "asuransi_standar": ["bpjs"],
+    "ruang_piring": ["vvip", "vip", "mulyasuite"],
+    "ruang_disposable": ["iso", "igd"],
+    "menurut_bentuk": [
+      {
+        "bentuk": "Bubur Saring",
+        "alat": "Bowl"
+      },
+      {
+        "bentuk": "Makanan Cair",
+        "alat": "Gelas"
+      }
+    ],
+    "lainnya": "Ompreng"
+  },
+  "urutan_ruangan": {
+    "judul": "URUTAN RUANGAN",
+    "keterangan": "Rentang nomor kamar, diurutkan sesuai daftar",
+    "rentang": [
+      [301, 310],
+      [311, 320],
+      [401, 406],
+      [407, 416],
+      [511, 520]
+    ],
+    "nama_di_belakang": ["MULYA SUITE", "VVIP", "VIP", "ISO"]
+  },
+  "alergi": {
+    "judul": "ALERGI",
+    "keterangan": "pelengkap = kata kedua yang ikut alergi (X Susu Sapi). kata_bukan_bahan = dibuang dari kalimat alergi",
+    "pelengkap": ["sapi", "ayam", "tanah", "kedelai", "laut", "kambing", "bebek", "mede", "almond", "putih", "kuning", "tawar"],
+    "kata_bukan_bahan": ["terhadap", "pada", "makanan", "bahan", "pasien", "px", "punya", "ada", "memiliki", "riwayat"]
+  },
+  "batas_karakter": {
+    "judul": "BATAS KARAKTER LABEL",
+    "keterangan": "Alergi tidak pernah dipotong",
+    "ket": 50,
+    "diet": 60,
+    "alergi": 60
+  },
+  "ai": {
+    "judul": "TUGAS DAN CONTOH UNTUK AI (dibaca worker.js)",
+    "keterangan": "Tambahkan contoh kalimat fiktif kalau AI salah membaca suatu kasus",
+    "aturan_tambahan": [],
+    "contoh": [
+      "ket \"pasien tidak bisa makan ikan\", diet \"\" -> alergi \"X Ikan\", diet \"\", ket \"\"",
+      "ket \"Tidak ada alergi\", diet \"\" -> alergi \"-\", diet \"\", ket \"\"",
+      "ket \"lauk dicincang, alergi udang dan telur\", diet \"diit jantung + rendah garm + dm 3x 1\" -> alergi \"X Udang X Telur\", diet \"Jantung, R. Garam, DM 3x1\", ket \"Lauk Dicincang\"",
+      "ket \"diit TKTP alergi Udang\", diet \"\" -> alergi \"X Udang\", diet \"TKTP\", ket \"\"",
+      "ket \"susu 100cc jam 10,15\", diet \"\" -> alergi \"\", diet \"\", ket \"Susu 100cc (10,15)\""
+    ]
+  }
+}
