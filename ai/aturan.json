@@ -11,6 +11,10 @@
       {
         "dari": "diitnya",
         "jadi": "Dietnya"
+      },
+      {
+        "dari": "untuk ortu",
+        "jadi": "U.Ortu"
       }
     ]
   },
@@ -146,6 +150,190 @@
     "ket": 50,
     "diet": 60,
     "alergi": 60
+  },
+  "jadwal_makan": {
+    "judul": "JADWAL MAKAN (diringkas ke Ket. Lain)",
+    "keterangan": "Dibaca Code.gs. suplemen = merek susu yang dikenali. jam_utama tidak ditulis kecuali di ruang_tulis_semua_jam (kosongkan [] untuk menulis semua jam). contoh diperiksa lewat menu Tes aturan GitHub",
+    "suplemen": ["peptisol", "entramix", "nefrisol", "peptamen", "diabetasol", "hepatosol", "ensure", "neomune", "fresubin", "nutren", "glucerna", "nephrisol", "proten"],
+    "jam_utama": [6, 7, 11, 12, 18],
+    "ruang_tulis_semua_jam": ["icu", "iccu", "nicu", "picu"],
+    "contoh": [
+      {
+        "judul": "Lunak cincang + Peptisol",
+        "ruang": "414 A",
+        "teks": [
+          "- Makanan lunak, lauk cincang",
+          "- Peptisol 1 sachet/ hari",
+          "- Extra putih telur 1.5 butir",
+          "- EVOO 4.5 SDM",
+          "07.00 Makanan lunak, lauk cincang + EVOO 1/2 SDM",
+          "10.00 Peptisol 1/2 sachet + air 100 ml + EVOO 1 SDM",
+          "12.00 Makanan lunak, lauk cincang + EVOO 1 SDM",
+          "15.00 Peptisol 1/2 sachet + air 100 ml + EVOO 1 SDM",
+          "18.00 Makanan lunak, lauk cincang + EVOO 1 SDM"
+        ],
+        "hasil": "Cincang+Putel&SusuPeptisol2x100cc10.15"
+      },
+      {
+        "judul": "Nasi + Entramix",
+        "ruang": "414 A",
+        "teks": [
+          "- nasi + lauk hewani + lauk nabati + Sayur 3 porsi/ hari",
+          "- Entramix 1 sachet/ hari",
+          "- VCO 3 SDM",
+          "07.00 Nasi, lauk, sayur 1 porsi",
+          "10.00 Entramix 1/2 sachet + air 100 ml + VCO 1 1/2 SDM",
+          "12.00 Nasi, lauk, sayur 1 porsi",
+          "15.00 Entramix 1/2 sachet + air 100 ml + VCO 1 1/2 SDM",
+          "18.00 Nasi, lauk, sayur 1 porsi"
+        ],
+        "hasil": "SusuEntramix2x100cc10.15"
+      },
+      {
+        "judul": "Putih telur 1 butir tiap makan",
+        "ruang": "414 A",
+        "teks": [
+          "- makanan biasa 3x",
+          "- peptisol 250 kalori",
+          "- extra putih telur 3 butir",
+          "- VCO 3 SDM",
+          "07.00 makanan biasa  + putih telur 1 butir",
+          "10.00 peptisol 1/2 sachet + air 100ml + VCO 1.5 SDM",
+          "12.00 makanan biasa  + putih telur 1 butir",
+          "15.00 peptisol 1/2 sachet + air 100ml + VCO 1.5 SDM",
+          "18.00 makanan biasa  + putih telur 1 butir"
+        ],
+        "hasil": "Putel&SusuPeptisol2x100cc10.15"
+      },
+      {
+        "judul": "Putih telur hanya di daftar",
+        "ruang": "414 A",
+        "teks": [
+          "- makanan biasa 3x",
+          "- peptisol 250 kalori",
+          "- extra putih telur 3 butir",
+          "- VCO 3 SDM",
+          "07.00 makanan biasa",
+          "10.00 peptisol 1/2 sachet + air 100ml + VCO 1.5 SDM",
+          "12.00 makanan biasa",
+          "15.00 peptisol 1/2 sachet + air 100ml + VCO 1.5 SDM",
+          "18.00 makanan biasa"
+        ],
+        "hasil": "Putel&SusuPeptisol2x100cc10.15"
+      },
+      {
+        "judul": "Putih telur 2 butir tiap makan",
+        "ruang": "414 A",
+        "teks": [
+          "- makanan biasa 3x",
+          "- peptisol 250 kalori",
+          "- extra putih telur 3 butir",
+          "- VCO 3 SDM",
+          "07.00 makanan biasa + extra putih telur 2 butir",
+          "10.00 peptisol 1/2 sachet + air 100ml + VCO 1.5 SDM",
+          "12.00 makanan biasa + extra putih telur 2 butir",
+          "15.00 peptisol 1/2 sachet + air 100ml + VCO 1.5 SDM",
+          "18.00 makanan biasa + extra putih telur 2 butir"
+        ],
+        "hasil": "Putel@2&SusuPeptisol2x100cc10.15"
+      },
+      {
+        "judul": "Bubur saring + Peptisol",
+        "ruang": "414 A",
+        "teks": [
+          "06.00 bubur saring 200 cc",
+          "10.00 peptisol 1/2 sachet + 100ml air",
+          "14.00 bubur saring 200cc +EVOO 7.5 ml",
+          "18.00 bubur saring 200 cc + EVOO 7.5 ml",
+          "22.00 peptisol 1/2 sachet + 100ml air + EVOO 7.5 ml"
+        ],
+        "hasil": "BS200cc14&SusuPeptisol2x100cc10.22",
+        "bentuk": "Bubur Saring"
+      },
+      {
+        "judul": "Bubur saring + Peptisol (ICU)",
+        "ruang": "ICU 2",
+        "teks": [
+          "06.00 bubur saring 200 cc",
+          "10.00 peptisol 1/2 sachet + 100ml air",
+          "14.00 bubur saring 200cc +EVOO 7.5 ml",
+          "18.00 bubur saring 200 cc + EVOO 7.5 ml",
+          "22.00 peptisol 1/2 sachet + 100ml air + EVOO 7.5 ml"
+        ],
+        "hasil": "BS200cc6.14.18&SusuPeptisol2x100cc10.22",
+        "bentuk": "Bubur Saring"
+      },
+      {
+        "judul": "Cair + jus, dua takaran",
+        "ruang": "515",
+        "teks": [
+          "06.00 peptisol 1 sachet + air 200ml + evoo 1 sdm",
+          "10.00 jus buah 100 kalori + evoo 1 sdm",
+          "14.00 peptisol 1 sachet + air 200 ml + evoo 1 sdm",
+          "18.00 peptisol 1/2 sachet + air 100 ml + madu 7.5 ml",
+          "22.00 peptisol 1/2 sachet + air 100 ml + evoo 1 sdm"
+        ],
+        "hasil": "Jus10SusuPeptisol200cc14&100cc22",
+        "bentuk": "Makanan Cair"
+      },
+      {
+        "judul": "Cair + jus, dua takaran (ICU)",
+        "ruang": "ICU 1",
+        "teks": [
+          "06.00 peptisol 1 sachet + air 200ml + evoo 1 sdm",
+          "10.00 jus buah 100 kalori + evoo 1 sdm",
+          "14.00 peptisol 1 sachet + air 200 ml + evoo 1 sdm",
+          "18.00 peptisol 1/2 sachet + air 100 ml + madu 7.5 ml",
+          "22.00 peptisol 1/2 sachet + air 100 ml + evoo 1 sdm"
+        ],
+        "hasil": "Jus10SusuPeptisol200cc6.14&100cc18.22",
+        "bentuk": "Makanan Cair"
+      },
+      {
+        "judul": "Refeeding",
+        "ruang": "414 A",
+        "teks": [
+          "- peptisol 500 kalori",
+          "- Jus buah 100 kalori",
+          "07.00 Peptisol 1/2 sachet + air 100ml",
+          "10.00 Jus buah 50 kalori",
+          "12.00 Peptisol 1/2 sachet + air 100 ml",
+          "15.00 Jus buah 50 kalori",
+          "18.00 Peptisol 1/2 sachet + air 100 ml",
+          "21.00 Peptisol 1/2 sachet + air 100 ml"
+        ],
+        "hasil": "Jus10.15SusuPeptisol100cc21",
+        "bentuk": "Makanan Cair"
+      },
+      {
+        "judul": "Refeeding (ICU)",
+        "ruang": "ICU 3",
+        "teks": [
+          "- peptisol 500 kalori",
+          "- Jus buah 100 kalori",
+          "07.00 Peptisol 1/2 sachet + air 100ml",
+          "10.00 Jus buah 50 kalori",
+          "12.00 Peptisol 1/2 sachet + air 100 ml",
+          "15.00 Jus buah 50 kalori",
+          "18.00 Peptisol 1/2 sachet + air 100 ml",
+          "21.00 Peptisol 1/2 sachet + air 100 ml"
+        ],
+        "hasil": "Jus10.15SusuPeptisol4x100cc7.12.18.21",
+        "bentuk": "Makanan Cair"
+      },
+      {
+        "judul": "Lunak + jus + Peptisol",
+        "ruang": "518",
+        "teks": [
+          "07.00 Makanan lunak",
+          "10.00 jus buah 100 kalori",
+          "12.00 makanan lunak + putih telur 1 butir",
+          "15.00 peptisol 1 sachet + air 200ml",
+          "18.00 makanan lunak + putih telur 1 butir"
+        ],
+        "hasil": "Putel&Jus10SusuPeptisol200cc15"
+      }
+    ]
   },
   "ai": {
     "judul": "TUGAS DAN CONTOH UNTUK AI (dibaca worker.js)",
