@@ -273,7 +273,7 @@
           "18.00 peptisol 1/2 sachet + air 100 ml + madu 7.5 ml",
           "22.00 peptisol 1/2 sachet + air 100 ml + evoo 1 sdm"
         ],
-        "hasil": "Jus 10, Susu Peptisol 200cc 14 | 100cc 22",
+        "hasil": "Jus 10, Susu Peptisol 200cc 6&14 | 100cc 18&22",
         "bentuk": "Makanan Cair"
       },
       {
@@ -302,7 +302,7 @@
           "18.00 Peptisol 1/2 sachet + air 100 ml",
           "21.00 Peptisol 1/2 sachet + air 100 ml"
         ],
-        "hasil": "Jus 10&15, Susu Peptisol 100cc 21",
+        "hasil": "Jus 10&15, Susu Peptisol 4x100cc 7&12&18&21",
         "bentuk": "Makanan Cair"
       },
       {
@@ -319,6 +319,20 @@
           "21.00 Peptisol 1/2 sachet + air 100 ml"
         ],
         "hasil": "Jus 10&15, Susu Peptisol 4x100cc 7&12&18&21",
+        "bentuk": "Makanan Cair"
+      },
+      {
+        "judul": "Refeeding NGT 5x, jam makan utama ikut dihitung",
+        "ruang": "414 D",
+        "teks": [
+          "- peptisol 5x1/2 sachet",
+          "06.00 peptisol 1/2 sachet + air 100cc",
+          "10.00 peptisol 1/2 sachet + air 100cc",
+          "14.00 peptisol 1/2 sachet + air 100cc",
+          "16.00 peptisol 1/2 sachet + air 100cc",
+          "20.00 peptisol 1/2 sachet + air 100cc"
+        ],
+        "hasil": "Susu Peptisol 5x100cc 6&10&14&16&20",
         "bentuk": "Makanan Cair"
       },
       {
