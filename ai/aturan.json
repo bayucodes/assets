@@ -353,6 +353,18 @@
       {"kata": ["gula darah tinggi", "diabetes", "hiperglikemia"], "diet": "DM", "ket": ""}
     ]
   },
+  "pramusaji": {
+    "judul": "REKAP PRAMUSAJI",
+    "keterangan": "Satu bagian = satu halaman PDF. kata = bagian nama ruangan (diperiksa dulu), rentang = nomor kamar",
+    "halaman": [
+      {"judul": "VK & ICU - Lantai 2", "kata": ["vk", "icu", "iccu", "nicu", "picu"], "rentang": []},
+      {"judul": "301-310 - Lantai 3 Kiri", "kata": [], "rentang": [[301, 310]]},
+      {"judul": "311-320 - Lantai 3 Kanan", "kata": [], "rentang": [[311, 320]]},
+      {"judul": "401-406 & Mulya Suite - Lantai 4 Kanan", "kata": ["mulya suite"], "rentang": [[401, 406]]},
+      {"judul": "407-416 - Lantai 4 Kiri", "kata": [], "rentang": [[407, 416]]},
+      {"judul": "511-520 - Lantai 5 Kanan", "kata": [], "rentang": [[511, 520]]}
+    ]
+  },
   "ai": {
     "judul": "TUGAS DAN CONTOH UNTUK AI (dibaca worker.js)",
     "keterangan": "Tambahkan contoh kalimat fiktif kalau AI salah membaca suatu kasus",
