@@ -153,7 +153,7 @@
   },
   "jadwal_makan": {
     "judul": "JADWAL MAKAN (diringkas ke Ket. Lain)",
-    "keterangan": "Dibaca Code.gs. suplemen = merek susu yang dikenali. jam_utama tidak ditulis kecuali di ruang_tulis_semua_jam (kosongkan [] untuk menulis semua jam). contoh diperiksa lewat menu Tes aturan GitHub",
+    "keterangan": "Dibaca Code.gs. suplemen = merek susu yang dikenali. jam_utama tidak ditulis hanya jika ada makanan padat, kecuali di ruang_tulis_semua_jam (kosongkan [] untuk menulis semua jam). contoh diperiksa lewat menu Tes aturan GitHub",
     "suplemen": ["peptisol", "entramix", "nefrisol", "peptamen", "diabetasol", "hepatosol", "ensure", "neomune", "fresubin", "nutren", "glucerna", "nephrisol", "proten"],
     "jam_utama": [6, 7, 11, 12, 17, 18],
     "ruang_tulis_semua_jam": ["icu", "iccu", "nicu", "picu"],
@@ -247,7 +247,7 @@
           "18.00 bubur saring 200 cc + EVOO 7.5 ml",
           "22.00 peptisol 1/2 sachet + 100ml air + EVOO 7.5 ml"
         ],
-        "hasil": "BS 200cc 14, Susu Peptisol 2x100cc 10&22",
+        "hasil": "BS 200cc 06.14.18, Susu Peptisol 100cc 10.22",
         "bentuk": "Bubur Saring"
       },
       {
@@ -260,7 +260,7 @@
           "18.00 bubur saring 200 cc + EVOO 7.5 ml",
           "22.00 peptisol 1/2 sachet + 100ml air + EVOO 7.5 ml"
         ],
-        "hasil": "BS 200cc 6&14&18, Susu Peptisol 2x100cc 10&22",
+        "hasil": "BS 200cc 06.14.18, Susu Peptisol 100cc 10.22",
         "bentuk": "Bubur Saring"
       },
       {
@@ -273,7 +273,7 @@
           "18.00 peptisol 1/2 sachet + air 100 ml + madu 7.5 ml",
           "22.00 peptisol 1/2 sachet + air 100 ml + evoo 1 sdm"
         ],
-        "hasil": "Jus 10, Susu Peptisol 200cc 6&14 | 100cc 18&22",
+        "hasil": "Jus 10, Susu Peptisol 200cc 06.14 | 100cc 18.22",
         "bentuk": "Makanan Cair"
       },
       {
@@ -286,7 +286,7 @@
           "18.00 peptisol 1/2 sachet + air 100 ml + madu 7.5 ml",
           "22.00 peptisol 1/2 sachet + air 100 ml + evoo 1 sdm"
         ],
-        "hasil": "Jus 10, Susu Peptisol 200cc 6&14 | 100cc 18&22",
+        "hasil": "Jus 10, Susu Peptisol 200cc 06.14 | 100cc 18.22",
         "bentuk": "Makanan Cair"
       },
       {
@@ -302,7 +302,7 @@
           "18.00 Peptisol 1/2 sachet + air 100 ml",
           "21.00 Peptisol 1/2 sachet + air 100 ml"
         ],
-        "hasil": "Jus 10&15, Susu Peptisol 4x100cc 7&12&18&21",
+        "hasil": "Jus 10.15, Susu Peptisol 100cc 07.12.18.21",
         "bentuk": "Makanan Cair"
       },
       {
@@ -318,7 +318,7 @@
           "18.00 Peptisol 1/2 sachet + air 100 ml",
           "21.00 Peptisol 1/2 sachet + air 100 ml"
         ],
-        "hasil": "Jus 10&15, Susu Peptisol 4x100cc 7&12&18&21",
+        "hasil": "Jus 10.15, Susu Peptisol 100cc 07.12.18.21",
         "bentuk": "Makanan Cair"
       },
       {
@@ -332,7 +332,7 @@
           "16.00 peptisol 1/2 sachet + air 100cc",
           "20.00 peptisol 1/2 sachet + air 100cc"
         ],
-        "hasil": "Susu Peptisol 5x100cc 6&10&14&16&20",
+        "hasil": "Susu Peptisol 100cc 06.10.14.16.20",
         "bentuk": "Makanan Cair"
       },
       {
@@ -391,7 +391,7 @@
       "ket \"Tidak ada alergi\", diet \"\" -> alergi \"-\", diet \"\", ket \"\"",
       "ket \"lauk dicincang, alergi udang dan telur\", diet \"diit jantung + rendah garm + dm 3x 1\" -> alergi \"X Udang X Telur\", diet \"Jantung, R. Garam, DM 3x1\", ket \"Lauk Dicincang\"",
       "ket \"diit TKTP alergi Udang\", diet \"\" -> alergi \"X Udang\", diet \"TKTP\", ket \"\"",
-      "ket \"susu 100cc jam 10,15\", diet \"\" -> alergi \"\", diet \"\", ket \"Susu 100cc 10&15\""
+      "ket \"susu 100cc jam 10,15\", diet \"\" -> alergi \"\", diet \"\", ket \"Susu 100cc 10.15\""
     ]
   }
 }
