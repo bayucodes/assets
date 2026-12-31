@@ -111,7 +111,7 @@
   "alat_makan": {
     "judul": "ALAT MAKAN",
     "keterangan": "Prioritas dari atas: asuransi, VK isolasi, ruang_piring, ruang_disposable, bentuk, lainnya. kata_infeksi (di catatan, diagnosa, ruangan, atau baris mapping) selalu Disposable, termasuk VK. Ruang ditulis huruf kecil tanpa spasi (awalan)",
-    "asuransi_standar": ["bpjs", "jasa raharja"],
+    "asuransi_standar": ["bpjs"],
     "ruang_piring": ["vvip", "vip", "mulyasuite"],
     "ruang_disposable": ["iso", "igd"],
     "kata_infeksi": ["hbsag", "infeksius", "isolasi", "iso", "campak", "measles", "morbili", "morbilli", "rubeola", "cacar", "varicella", "difteri", "difteria", "diphtheria", "tb", "tbc", "tbmdr", "mdr-tb", "mdrtb", "tuberkulosis", "tuberculosis", "tuberkulosa", "tuberculosa", "kp", "koch pulmonum", "bta", "covid", "sars", "mers", "hiv", "aids", "b20", "odha"],
