@@ -356,7 +356,7 @@
     "mpasi": {"kata": ["mpasi", "mp asi", "mp-asi"], "bentuk": "Bubur Saring", "alat": "Bowl"},
     "jam_makan": {"pagi": [6, 6.5], "siang": [11, 11.5], "malam": [17, 17.5]},
     "jeda_puasa_jam": 6,
-    "kata_operasi": ["sc", "operasi", "op", "kuret", "kuretase", "orif", "laparotomi", "apendiktomi", "appendektomi", "odontektomi", "pembedahan", "tindakan", "laparatomi", "laparatomy", "laparotomy", "appendiktomi", "apendektomi", "eksisi", "debridement", "debridemen", "debridment"],
+    "kata_operasi": ["sc", "operasi", "op", "kuret", "kuretase", "orif", "laparotomi", "apendiktomi", "appendektomi", "odontektomi", "pembedahan", "tindakan", "laparatomi", "laparatomy", "laparotomy", "appendiktomi", "apendektomi", "eksisi", "debridement", "debridemen", "debridment", "tonsilektomi", "tonsilektomy", "tonsillectomy", "cholecystectomy", "kolesistektomi", "laparoscopic", "laparoscopy", "laparoskopi", "litotripsi", "urs", "herniotomi", "hernioraphy", "mastektomi", "histerektomi", "amputasi", "kraniotomi"],
     "sampel": 1,
     "kata_request": ["cincang", "suwir", "halus", "blender", "potong", "kecap", "only", "kuah", "bbn", "bubur nasi", "lunch", "kentang", "roti", "lauk", "sayur", "buah", "pisang", "jeruk", "pepaya", "melon", "semangka", "putel", "telur", "ikan", "ayam", "daging", "tahu", "tempe", "santan", "berminyak", "pedas", "purin", "extra", "xtra", "ekstra", "tambah", "tanpa", "hindari", "pantang"],
     "tab_mapping": ["VK", "INTENSIF", "RWI ANAK", "RWI OBGYN", "RWI MULYA 1", "RWI MULYA 2", "RWI UMUM 1"],
